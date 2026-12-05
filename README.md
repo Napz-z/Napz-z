@@ -1,4 +1,4 @@
-### <img width="155" height="25" src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Napz&font=Doto" /> 👋
+### <img width="155" height="25" src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Napz&font=Doto" /> 
 
 Developer. Want to build useful things. Building useful things.
 
