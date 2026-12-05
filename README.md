@@ -1,66 +1,49 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Napz — Developer. Want to build useful things. Building useful things." src="./assets/banner-dark.svg" width="100%" />
-  </picture>
-</div>
+<br>
 
-<br />
+<p align="center">
+  <samp>
+    <b>Napz</b>
+    <br>
+    <sub>Developer. Want to build useful things. Building useful things.</sub>
+    <br><br>
+    <a href="https://cleanmymetadata.com">cleanmymetadata</a> &nbsp;·&nbsp;
+    <a href="https://skilldex.io">skilldex</a> &nbsp;·&nbsp;
+    <a href="https://github.com/Napz-z/Portwhim">portwhim</a> &nbsp;·&nbsp;
+    <a href="https://wallpeek.me">wallpeek</a> &nbsp;·&nbsp;
+    <a href="https://minikk.vercel.app">minik</a>
+  </samp>
+</p>
 
-### Currently Building
+<br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://cleanmymetadata.com"><strong>CleanMyMetadata ↗</strong></a><br />
-      <sub><code>cleanmymetadata.com</code></sub>
-      <br /><br />
-      Free, zero-upload, lossless metadata cleaner for images, video, PDF, Office docs, and AI text watermarks — 100% locally in your browser.
-      <br /><br />
-      <kbd>Zero Upload</kbd> <kbd>Lossless</kbd> <kbd>11 Formats</kbd> <kbd>Astro</kbd>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://skilldex.io"><strong>SkillDex ↗</strong></a><br />
-      <sub><code>skilldex.io</code> · <a href="https://github.com/Napz-z/SkillDex-submissions">Submissions</a></sub>
-      <br /><br />
-      Curated agent skills directory for Claude Code, Codex, Cursor, and Gemini — verified against upstream repositories.
-      <br /><br />
-      <kbd>Agent Skills</kbd> <kbd>Claude Code</kbd> <kbd>Cursor</kbd> <kbd>Codex</kbd>
-    </td>
-  </tr>
-</table>
+---
 
-### Other Projects
+<br>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Napz-z/Portwhim"><strong>Portwhim ↗</strong></a><br />
-      <sub>Local-first desktop app to inspect ports, identify dev processes, and stop unwanted services.</sub><br /><br />
-      <kbd>Rust</kbd> <kbd>Tauri</kbd> <kbd>React</kbd>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://wallpeek.me"><strong>Wallpeek ↗</strong></a><br />
-      <sub>An integrated wallpaper station built for browsing and downloading high-res visuals.</sub><br /><br />
-      <kbd>TypeScript</kbd> <kbd>Web</kbd>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://minikk.vercel.app"><strong>Minik ↗</strong></a><br />
-      <sub>A simple, fast short-link web application implemented with Next.js.</sub><br /><br />
-      <kbd>Next.js</kbd> <kbd>TypeScript</kbd>
-    </td>
-  </tr>
-</table>
+<p>
+  <samp><b>Currently building</b></samp>
+</p>
 
-<br />
+<p>
+  <a href="https://cleanmymetadata.com"><b>CleanMyMetadata</b></a> &nbsp;<sub><samp>cleanmymetadata.com</samp></sub><br>
+  <sub>Free, zero-upload, lossless metadata cleaner for images, video, PDF, Office &amp; AI text — 100% locally in your browser.</sub>
+</p>
 
-<div align="center">
-  <kbd>TypeScript</kbd>&nbsp;
-  <kbd>Rust</kbd>&nbsp;
-  <kbd>Astro</kbd>&nbsp;
-  <kbd>React</kbd>&nbsp;
-  <kbd>Next.js</kbd>&nbsp;
-  <kbd>Tauri</kbd>&nbsp;
-  <kbd>Cloudflare</kbd>
-</div>
+<p>
+  <a href="https://skilldex.io"><b>SkillDex</b></a> &nbsp;<sub><samp>skilldex.io</samp></sub><br>
+  <sub>Curated agent skills directory for Claude Code, Codex, Cursor, and Gemini.</sub>
+</p>
+
+<br>
+
+<p>
+  <samp><b>Other projects</b></samp>
+</p>
+
+<p>
+  <a href="https://github.com/Napz-z/Portwhim"><b>Portwhim</b></a> &nbsp;<sub>— Local-first desktop app to inspect ports and dev processes</sub><br>
+  <a href="https://wallpeek.me"><b>Wallpeek</b></a> &nbsp;<sub>— Integrated wallpaper station</sub><br>
+  <a href="https://minikk.vercel.app"><b>Minik</b></a> &nbsp;<sub>— Short-link app built with Next.js</sub>
+</p>
+
+<br>
