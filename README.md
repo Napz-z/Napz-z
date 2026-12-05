@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Napz
 
-<!--
-**Napz-z/Napz-z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer. Want to build useful things. Building useful things.
 
-Here are some ideas to get you started:
+#### Currently building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[CleanMyMetadata](https://cleanmymetadata.com)** — Free, zero-upload, lossless metadata cleaner for images, video, PDF, Office docs, and AI text watermarks. Everything runs locally in your browser.
+- **[SkillDex](https://skilldex.io)** — Curated agent skills directory for Claude Code, Codex, Cursor, and Gemini. ([Submit a skill](https://github.com/Napz-z/SkillDex-submissions))
+- **[Portwhim](https://github.com/Napz-z/Portwhim)** — Local-first desktop app to inspect ports, identify dev processes, and stop unwanted services (Tauri + Rust + React).
+
+#### Other projects
+
+- **[Wallpeek](https://wallpeek.me)** — Integrated wallpaper station.
+- **[Minik](https://minikk.vercel.app)** — Simple short-link app built with Next.js.
