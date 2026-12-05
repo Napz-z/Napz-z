@@ -1,14 +1,18 @@
-### <img width="155" height="25" src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Napz&font=Doto" /> 
+### Hi, I'm Napz
 
 Developer. Want to build useful things. Building useful things.
 
-#### Currently building
+<br>
 
-- **[CleanMyMetadata](https://cleanmymetadata.com)** — Free, zero-upload, lossless metadata cleaner for images, video, PDF, Office & AI text, running 100% locally in your browser.
-- **[SkillDex](https://skilldex.io)** — Curated agent skills directory for Claude Code, Codex, Cursor, and Gemini. ([Submit a skill](https://github.com/Napz-z/SkillDex-submissions))
+<samp><b>Currently building</b></samp>
 
-#### Other projects
+- **[CleanMyMetadata](https://cleanmymetadata.com)** &nbsp;<sub><samp>cleanmymetadata.com</samp></sub><br><sub>Free, zero-upload, lossless metadata cleaner for images, video, PDF, Office &amp; AI text — 100% locally in your browser.</sub>
+- **[SkillDex](https://skilldex.io)** &nbsp;<sub><samp>skilldex.io</samp></sub><br><sub>Curated agent skills directory for Claude Code, Codex, Cursor, and Gemini.</sub>
 
-- **[Portwhim](https://github.com/Napz-z/Portwhim)** — Local-first desktop app to inspect ports, identify dev processes, and stop unwanted services (Tauri / Rust).
-- **[Wallpeek](https://wallpeek.me)** — Integrated wallpaper station.
-- **[Minik](https://minikk.vercel.app)** — Short-link app built with Next.js.
+<br>
+
+<samp><b>Other projects</b></samp>
+
+- **[Portwhim](https://github.com/Napz-z/Portwhim)** &nbsp;<sub>— Local-first desktop app to inspect ports, identify dev processes, and stop unwanted services</sub>
+- **[Wallpeek](https://wallpeek.me)** &nbsp;<sub>— Integrated wallpaper station</sub>
+- **[Minik](https://minikk.vercel.app)** &nbsp;<sub>— Short-link app built with Next.js</sub>
